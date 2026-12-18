@@ -9,7 +9,7 @@ I'm documenting my learning by pushing code and implementations topic by topic.
 ## 📚 Topics Covered
 
 - [x] LLMs – Working with Large Language Models
-- [ ] Prompt Templates
+- [x] Prompt Templates
 - [ ] Output Parsers
 - [ ] Chains
 - [ ] Document Loaders
