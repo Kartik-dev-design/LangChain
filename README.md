@@ -11,7 +11,7 @@ I'm documenting my learning by pushing code and implementations topic by topic.
 - [x] LLMs – Working with Large Language Models
 - [x] Prompt Templates
 - [x] Output Parsers
-- [ ] Chains
+- [x] Chains
 - [ ] Document Loaders
 - [ ] Text Splitters
 - [ ] Embeddings
