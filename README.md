@@ -12,7 +12,7 @@ I'm documenting my learning by pushing code and implementations topic by topic.
 - [x] Prompt Templates
 - [x] Output Parsers
 - [x] Chains
-- [ ] Document Loaders
+- [x] Document Loaders
 - [ ] Text Splitters
 - [ ] Embeddings
 - [ ] Vector Databases
