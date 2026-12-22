@@ -13,9 +13,9 @@ I'm documenting my learning by pushing code and implementations topic by topic.
 - [x] Output Parsers
 - [x] Chains
 - [x] Document Loaders
-- [ ] Text Splitters
-- [ ] Embeddings
-- [ ] Vector Databases
+- [x] Text Splitters
+- [x] Embeddings
+- [x] Vector Databases
 - [ ] Retrieval Augmented Generation (RAG)
 - [ ] AI Agents
 - [ ] LangGraph
