@@ -16,8 +16,8 @@ I'm documenting my learning by pushing code and implementations topic by topic.
 - [x] Text Splitters
 - [x] Embeddings
 - [x] Vector Databases
-- [ ] Retrieval Augmented Generation (RAG)
-- [ ] AI Agents
+- [x] Retrieval Augmented Generation (RAG)
+- [x] AI Agents
 - [ ] LangGraph
 
 ## 📂 Repository Structure
