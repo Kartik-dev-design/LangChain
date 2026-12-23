@@ -18,7 +18,6 @@ I'm documenting my learning by pushing code and implementations topic by topic.
 - [x] Vector Databases
 - [x] Retrieval Augmented Generation (RAG)
 - [x] AI Agents
-- [ ] LangGraph
 
 ## 📂 Repository Structure
 
